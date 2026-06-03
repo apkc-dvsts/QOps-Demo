@@ -1,0 +1,27 @@
+Id: vDhvSum
+Name: 
+Properties:
+  qInfo:
+    qId: vDhvSum
+    qType: measure
+  qMeasure:
+    coloring: {}
+    isCustomFormatted: false
+    qActiveExpression: 0
+    qDef: Sum ([Actual Amount])
+    qExpressions: []
+    qGrouping: N
+    qLabel: Actual Amount
+    qNumFormat:
+      qDec: .
+      qFmt: $#,##0.00;($#,##0.00)
+      qnDec: 2
+      qThou: ','
+      qType: M
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Actual Amount
+QOpsVersion: 3.0.5
+...

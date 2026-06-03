@@ -1,0 +1,19 @@
+Id: mFFs
+Name: 
+Properties:
+  qDim:
+    qFieldDefs:
+    - Area
+    qFieldLabels:
+    - Area
+    qGrouping: N
+    title: Area
+  qInfo:
+    qId: mFFs
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Area
+QOpsVersion: 3.0.5
+...

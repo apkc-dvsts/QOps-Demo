@@ -1,0 +1,19 @@
+Id: Vnqzv
+Name: 
+Properties:
+  qDim:
+    qFieldDefs:
+    - Account Billing Country
+    qFieldLabels:
+    - Country
+    qGrouping: N
+    title: Country
+  qInfo:
+    qId: Vnqzv
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Country
+QOpsVersion: 3.0.5
+...

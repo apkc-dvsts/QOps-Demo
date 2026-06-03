@@ -1,0 +1,23 @@
+Id: CGqTNpj
+Name: 
+Properties:
+  qInfo:
+    qId: CGqTNpj
+    qType: measure
+  qMeasure:
+    coloring: {}
+    qActiveExpression: 0
+    qDef: Sum ([Budget Sales])+10
+    qExpressions: []
+    qGrouping: N
+    qLabel: Budget $ bla-bla-bla
+    qNumFormat:
+      qnDec: 10
+      qType: U
+      qUseThou: 0
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Budget $
+QOpsVersion: 3.0.5
+...

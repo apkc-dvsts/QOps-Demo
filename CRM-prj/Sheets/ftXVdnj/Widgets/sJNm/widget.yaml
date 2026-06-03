@@ -1,0 +1,16 @@
+Children: []
+Column: 0
+Height: 12
+Id: sJNm
+Properties:
+  qExtendsId: vwvQpj
+  qInfo:
+    qId: sJNm
+    qType: barchart
+  qMetaDef: {}
+QOpsVersion: 3.0.5
+Row: 0
+Title: Sales Rep - Avg Closed Revenue per Opportunity
+Type: barchart
+Width: 11
+...

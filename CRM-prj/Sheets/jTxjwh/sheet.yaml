@@ -1,0 +1,26 @@
+QOpsVersion: 3.0.5
+Sheet:
+  Approved: true
+  Description: Explore the revenue by industry.
+  Id: jTxjwh
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Revenue by Industry
+SheetProperties:
+  Id: jTxjwh
+  Properties:
+    columns: 24
+    qInfo:
+      qId: jTxjwh
+      qType: sheet
+    qMetaDef:
+      description: Explore the revenue by industry.
+      title: Revenue by Industry
+    rank: 0.875
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/Salesforce4.png
+...

@@ -1,0 +1,26 @@
+QOpsVersion: 3.0.5
+Sheet:
+  Approved: true
+  Description: ""
+  Id: 05ad272b-aa4e-400d-9862-ad1ea55b0d32
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Customer Analysis Across Products & Sales Reps
+SheetProperties:
+  Id: 05ad272b-aa4e-400d-9862-ad1ea55b0d32
+  Properties:
+    columns: 24
+    qInfo:
+      qId: 05ad272b-aa4e-400d-9862-ad1ea55b0d32
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: Customer Analysis Across Products & Sales Reps
+    rank: 0.75
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/CGS_Customer_Analysis.png
+...

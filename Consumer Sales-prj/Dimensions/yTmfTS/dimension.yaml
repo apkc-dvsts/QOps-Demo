@@ -1,0 +1,20 @@
+Id: yTmfTS
+Name: 
+Properties:
+  isEditMode: true
+  qDim:
+    qFieldDefs:
+    - state_name
+    qFieldLabels:
+    - state name
+    qGrouping: N
+    title: state name
+  qInfo:
+    qId: yTmfTS
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: state name
+QOpsVersion: 3.0.5
+...

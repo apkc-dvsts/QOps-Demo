@@ -1,0 +1,24 @@
+Description: |-
+  Welcome to CRM Dashboard.
+
+  This demo provides a look at your CRM data.  Analyze everything from accounts and opportunities to sales representative's performance.  Answer questions such as: 
+
+  What are the top 10 closed won opportunities?
+
+  What stage are the current opportunities in?
+
+  Is there a correlation between the number of customers and the opportunity value and number won?
+Id: 3d876f47-75fd-4275-8694-431435da52f0
+Name: CRM
+Owner:
+  name: Demo
+  ownerId: 
+  userDirectory: DVSTS
+Properties: []
+Published: true
+QOpsVersion: 3.0.5
+ReleaseId: 
+Space: 
+Stream: Demo
+ThumbnailUrl: /appcontent/_self/Thumbnails-salesforce.png
+...

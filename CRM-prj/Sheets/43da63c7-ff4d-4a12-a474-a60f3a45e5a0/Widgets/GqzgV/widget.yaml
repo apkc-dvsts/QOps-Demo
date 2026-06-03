@@ -1,0 +1,25 @@
+Children:
+- gPQJVgu
+- qgpmKHS
+Column: 0
+Height: 1
+Id: GqzgV
+Properties:
+  footnote: ""
+  qChildListDef:
+    qData:
+      info: /qInfo
+  qInfo:
+    qId: GqzgV
+    qType: filterpane
+  qMetaDef: {}
+  showTitles: false
+  subtitle: ""
+  title: ""
+  visualization: filterpane
+QOpsVersion: 3.0.5
+Row: 0
+Title: ""
+Type: filterpane
+Width: 10
+...

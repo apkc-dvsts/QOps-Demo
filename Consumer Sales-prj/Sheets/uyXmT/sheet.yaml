@@ -1,0 +1,28 @@
+QOpsVersion: 3.0.5
+Sheet:
+  Approved: true
+  Description: ""
+  Id: uyXmT
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: KPI Dashboard
+SheetProperties:
+  Id: uyXmT
+  Properties:
+    columns: 36
+    gridMode: edit
+    gridResolution: large
+    qInfo:
+      qId: uyXmT
+      qType: sheet
+    qMetaDef:
+      description: ""
+      title: KPI Dashboard
+    rank: -1
+    rows: 18
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/CGS_Dashboard.png
+...

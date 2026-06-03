@@ -1,0 +1,15 @@
+Description: See through the eyes of a consumer goods company.  Analyze sales data by sales rep, by region, by product, etc.
+Id: ffb1bc43-0c8d-403e-93aa-7eb6e2bbd42a
+Name: Consumer Sales
+Owner:
+  name: Demo
+  ownerId: 
+  userDirectory: DVSTS
+Properties: []
+Published: true
+QOpsVersion: 3.0.5
+ReleaseId: 
+Space: 
+Stream: Demo
+ThumbnailUrl: /appcontent/_self/consumer.png
+...

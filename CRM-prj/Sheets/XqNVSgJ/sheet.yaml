@@ -1,0 +1,26 @@
+QOpsVersion: 3.0.5
+Sheet:
+  Approved: true
+  Description: Analyze the trends in deal size, win rate, number of opportunities and value.
+  Id: XqNVSgJ
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Trends
+SheetProperties:
+  Id: XqNVSgJ
+  Properties:
+    columns: 24
+    qInfo:
+      qId: XqNVSgJ
+      qType: sheet
+    qMetaDef:
+      description: Analyze the trends in deal size, win rate, number of opportunities and value.
+      title: Trends
+    rank: 0.5
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/Salesforce2.png
+...

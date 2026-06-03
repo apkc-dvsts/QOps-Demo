@@ -1,0 +1,26 @@
+QOpsVersion: 3.0.5
+Sheet:
+  Approved: true
+  Description: Take a closer look at the opportunity details on this sheet.
+  Id: BMTPUFE
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Opportunities
+SheetProperties:
+  Id: BMTPUFE
+  Properties:
+    columns: 24
+    qInfo:
+      qId: BMTPUFE
+      qType: sheet
+    qMetaDef:
+      description: Take a closer look at the opportunity details on this sheet.
+      title: Opportunities
+    rank: 0.75
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/Salesforce3.png
+...

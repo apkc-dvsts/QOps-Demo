@@ -1,0 +1,19 @@
+Id: MkeJHN
+Name: 
+Properties:
+  qDim:
+    qFieldDefs:
+    - Account Industry
+    qFieldLabels:
+    - Account Industry
+    qGrouping: N
+    title: Account Industry
+  qInfo:
+    qId: MkeJHN
+    qType: dimension
+  qMetaDef:
+    description: ""
+    tags: []
+    title: Account Industry
+QOpsVersion: 3.0.5
+...

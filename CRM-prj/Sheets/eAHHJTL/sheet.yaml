@@ -1,0 +1,27 @@
+QOpsVersion: 3.0.5
+Sheet:
+  Approved: true
+  Description: View the closed won opportunities as well as the top 10 open opportunities.
+  Id: eAHHJTL
+  Owner:
+    userDirectory: DVSTS
+    userId: demo
+  Published: true
+  Title: Dashboard
+SheetProperties:
+  Id: eAHHJTL
+  Properties:
+    columns: 24
+    gridMode: edit
+    qInfo:
+      qId: eAHHJTL
+      qType: sheet
+    qMetaDef:
+      description: View the closed won opportunities as well as the top 10 open opportunities.
+      title: Dashboard
+    rank: 0
+    rows: 12
+    thumbnail:
+      qStaticContentUrlDef:
+        qUrl: /appcontent/_self/Salesforce1.png
+...
